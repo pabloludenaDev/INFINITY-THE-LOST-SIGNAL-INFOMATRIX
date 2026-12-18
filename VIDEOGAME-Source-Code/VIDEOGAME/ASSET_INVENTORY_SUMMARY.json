@@ -1,0 +1,228 @@
+{
+  "generatedAt": "2026-12-18T00:03:58.557Z",
+  "artFileCount": 2871,
+  "artVisualCandidateRows": 2820,
+  "audioFolderFileCount": 405,
+  "audioPlayableFileCount": 402,
+  "appleDoubleAudioMetadataFiles": [
+    "assets\\AUDIO\\music\\zander_noriega-fight_them_until_we_cant\\__MACOSX\\._Zander Noriega - Fight Them Until We Cant.wav"
+  ],
+  "artExtensions": {
+    ".png": 2433,
+    ".svg": 382,
+    ".db": 4,
+    ".xml": 11,
+    ".swf": 5,
+    ".url": 17,
+    ".tmx": 3,
+    ".txt": 3,
+    ".tsx": 1,
+    ".html": 1,
+    ".ttf": 4,
+    ".ogg": 7
+  },
+  "audioExtensions": {
+    ".wav": 4,
+    ".ogg": 389,
+    ".url": 8,
+    ".ini": 1,
+    ".mp3": 3
+  },
+  "artStatusCounts": {
+    "Rejected for Carlos and John": 175,
+    "Rejected as runtime art": 16,
+    "Rejected for final scenes": 627,
+    "Pending map/icon approval": 155,
+    "Rejected as Mars scene art": 245,
+    "Rejected as spacecraft art": 303,
+    "Rejected for narrative fit": 50,
+    "Pending prop approval only": 57,
+    "Pending effects review": 78,
+    "Pending UI visual approval": 1113,
+    "Pending provenance verification": 1
+  },
+  "audioStatusCounts": {
+    "Pending audition and final mix approval": 396,
+    "Pending license verification and audition": 1,
+    "Pending audition; license verified": 1,
+    "Pending provenance, license verification, and audition": 4,
+    "Rejected; incomplete download": 1
+  },
+  "unverifiedAudioSources": [
+    {
+      "path": "assets\\AUDIO\\ambience\\609255__sieuamthanh__phong-nang-luong-4.wav",
+      "source": "SieuAmThanh (Freesound)",
+      "license": "Unverified"
+    },
+    {
+      "path": "assets\\AUDIO\\music\\the_field_of_dreams.mp3",
+      "source": "Not established",
+      "license": "Unverified"
+    },
+    {
+      "path": "assets\\AUDIO\\music\\zander_noriega-fight_them_until_we_cant\\Zander Noriega - Fight Them Until We Cant.mp3",
+      "source": "Zander Noriega (filename only)",
+      "license": "Unverified"
+    },
+    {
+      "path": "assets\\AUDIO\\music\\zander_noriega-fight_them_until_we_cant\\Zander Noriega - Fight Them Until We Cant.wav",
+      "source": "Zander Noriega (filename only)",
+      "license": "Unverified"
+    },
+    {
+      "path": "assets\\AUDIO\\sound-effects\\8-bit Explosion 2 - Kaino.mp3",
+      "source": "Kaino (filename only)",
+      "license": "Unverified"
+    },
+    {
+      "path": "assets/AUDIO/sound-effects/457159__benbojangles__desert-binaural-wind.wav.crdownload (previously observed; absent at current baseline)",
+      "source": "Benbojangles (Freesound)",
+      "license": "Unverified"
+    }
+  ],
+  "archiveOrPartialFiles": [],
+  "licenseFiles": [],
+  "kenneyPackDirectories": [
+    "kenney_alien-ufo-pack",
+    "kenney_impact-sounds",
+    "kenney_interface-sounds",
+    "kenney_music-jingles",
+    "kenney_planets",
+    "kenney_platformer-characters",
+    "kenney_platformer-pack-industrial",
+    "kenney_robot-pack",
+    "kenney_roguelike-rpg-pack",
+    "kenney_sci-fi-rts",
+    "kenney_sci-fi-sounds",
+    "kenney_simple-space",
+    "kenney_sketch-desert",
+    "kenney_smoke-particles",
+    "kenney_space-shooter-remastered",
+    "kenney_tiny-factory",
+    "kenney_ui-pack-space-expansion"
+  ],
+  "contactSheetPath": "C:\\Users\\USUARI~1\\AppData\\Local\\Temp\\VIDEOGAME-asset-review-stage2\\ART_CONTACT_SHEET.html",
+  "reviewDirectory": "C:\\Users\\USUARI~1\\AppData\\Local\\Temp\\VIDEOGAME-asset-review-stage2",
+  "copiedContactSheetCandidates": [
+    {
+      "source": "assets\\ART\\characters\\kenney_platformer-characters\\Preview.png",
+      "copy": "visual-candidates/kenney_platformer-characters/01-Preview.png",
+      "pack": "kenney_platformer-characters"
+    },
+    {
+      "source": "assets\\ART\\characters\\kenney_platformer-characters\\Preview_KenneyNL.png",
+      "copy": "visual-candidates/kenney_platformer-characters/02-Preview_KenneyNL.png",
+      "pack": "kenney_platformer-characters"
+    },
+    {
+      "source": "assets\\ART\\enviroments\\kenney_platformer-pack-industrial\\Preview.png",
+      "copy": "visual-candidates/kenney_platformer-pack-industrial/03-Preview.png",
+      "pack": "kenney_platformer-pack-industrial"
+    },
+    {
+      "source": "assets\\ART\\enviroments\\kenney_platformer-pack-industrial\\Preview_KenneyNL.png",
+      "copy": "visual-candidates/kenney_platformer-pack-industrial/04-Preview_KenneyNL.png",
+      "pack": "kenney_platformer-pack-industrial"
+    },
+    {
+      "source": "assets\\ART\\enviroments\\kenney_platformer-pack-industrial\\Tilesheet\\platformerPack_industrial_tilesheet.png",
+      "copy": "visual-candidates/kenney_platformer-pack-industrial/05-platformerPack_industrial_tilesheet.png",
+      "pack": "kenney_platformer-pack-industrial"
+    },
+    {
+      "source": "assets\\ART\\enviroments\\kenney_platformer-pack-industrial\\Tilesheet\\platformerPack_industrial_tilesheet@2.png",
+      "copy": "visual-candidates/kenney_platformer-pack-industrial/06-platformerPack_industrial_tilesheet@2.png",
+      "pack": "kenney_platformer-pack-industrial"
+    },
+    {
+      "source": "assets\\ART\\enviroments\\kenney_roguelike-rpg-pack\\Preview.png",
+      "copy": "visual-candidates/kenney_roguelike-rpg-pack/07-Preview.png",
+      "pack": "kenney_roguelike-rpg-pack"
+    },
+    {
+      "source": "assets\\ART\\enviroments\\kenney_sci-fi-rts\\Preview.png",
+      "copy": "visual-candidates/kenney_sci-fi-rts/08-Preview.png",
+      "pack": "kenney_sci-fi-rts"
+    },
+    {
+      "source": "assets\\ART\\enviroments\\kenney_sci-fi-rts\\Preview_KenneyNL.png",
+      "copy": "visual-candidates/kenney_sci-fi-rts/09-Preview_KenneyNL.png",
+      "pack": "kenney_sci-fi-rts"
+    },
+    {
+      "source": "assets\\ART\\enviroments\\kenney_sci-fi-rts\\Tilesheet\\scifi_tilesheet.png",
+      "copy": "visual-candidates/kenney_sci-fi-rts/10-scifi_tilesheet.png",
+      "pack": "kenney_sci-fi-rts"
+    },
+    {
+      "source": "assets\\ART\\enviroments\\kenney_sci-fi-rts\\Tilesheet\\scifi_tilesheet@2.png",
+      "copy": "visual-candidates/kenney_sci-fi-rts/11-scifi_tilesheet@2.png",
+      "pack": "kenney_sci-fi-rts"
+    },
+    {
+      "source": "assets\\ART\\enviroments\\kenney_simple-space\\Preview.png",
+      "copy": "visual-candidates/kenney_simple-space/12-Preview.png",
+      "pack": "kenney_simple-space"
+    },
+    {
+      "source": "assets\\ART\\enviroments\\kenney_simple-space\\Tilesheet\\simpleSpace_tilesheet.png",
+      "copy": "visual-candidates/kenney_simple-space/13-simpleSpace_tilesheet.png",
+      "pack": "kenney_simple-space"
+    },
+    {
+      "source": "assets\\ART\\enviroments\\kenney_simple-space\\Tilesheet\\simpleSpace_tilesheet@2.png",
+      "copy": "visual-candidates/kenney_simple-space/14-simpleSpace_tilesheet@2.png",
+      "pack": "kenney_simple-space"
+    },
+    {
+      "source": "assets\\ART\\enviroments\\kenney_sketch-desert\\Preview.png",
+      "copy": "visual-candidates/kenney_sketch-desert/15-Preview.png",
+      "pack": "kenney_sketch-desert"
+    },
+    {
+      "source": "assets\\ART\\enviroments\\kenney_space-shooter-remastered\\Spritesheet\\sheet.png",
+      "copy": "visual-candidates/kenney_space-shooter-remastered/16-sheet.png",
+      "pack": "kenney_space-shooter-remastered"
+    },
+    {
+      "source": "assets\\ART\\enviroments\\kenney_space-shooter-remastered\\preview.png",
+      "copy": "visual-candidates/kenney_space-shooter-remastered/17-preview.png",
+      "pack": "kenney_space-shooter-remastered"
+    },
+    {
+      "source": "assets\\ART\\enviroments\\kenney_tiny-factory\\Preview.png",
+      "copy": "visual-candidates/kenney_tiny-factory/18-Preview.png",
+      "pack": "kenney_tiny-factory"
+    },
+    {
+      "source": "assets\\ART\\objects\\kenney_alien-ufo-pack\\Preview.png",
+      "copy": "visual-candidates/kenney_alien-ufo-pack/19-Preview.png",
+      "pack": "kenney_alien-ufo-pack"
+    },
+    {
+      "source": "assets\\ART\\objects\\kenney_planets\\Preview.png",
+      "copy": "visual-candidates/kenney_planets/20-Preview.png",
+      "pack": "kenney_planets"
+    },
+    {
+      "source": "assets\\ART\\objects\\kenney_robot-pack\\Preview.png",
+      "copy": "visual-candidates/kenney_robot-pack/21-Preview.png",
+      "pack": "kenney_robot-pack"
+    },
+    {
+      "source": "assets\\ART\\ui\\kenney_smoke-particles\\preview.png",
+      "copy": "visual-candidates/kenney_smoke-particles/22-preview.png",
+      "pack": "kenney_smoke-particles"
+    },
+    {
+      "source": "assets\\ART\\ui\\kenney_ui-pack-space-expansion\\Preview.png",
+      "copy": "visual-candidates/kenney_ui-pack-space-expansion/23-Preview.png",
+      "pack": "kenney_ui-pack-space-expansion"
+    },
+    {
+      "source": "assets\\ART\\characters\\kenney_platformer-characters\\PNG\\Adventurer\\Limbs\\arm.png",
+      "copy": "visual-candidates/kenney_platformer-characters/24-arm.png",
+      "pack": "kenney_platformer-characters"
+    }
+  ]
+}
